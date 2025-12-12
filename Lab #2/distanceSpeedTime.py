@@ -1,0 +1,12 @@
+# Clara J              9/17/25             Lab C
+
+# Citation: https://www.geeksforgeeks.org/aptitude/speed-time-distance/, 7/23/25, 9/17/25
+
+# Description: Making a thing to calculate mph using given numbers using code for Lab #2 in Comp 1270
+
+val1 = int(input("How fast was it going: "))
+val2 = int(input("How long did it take: "))
+
+distance = val1 * val2
+
+print("It traveled this many meters: " + str(distance))
